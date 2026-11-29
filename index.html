@@ -1,1 +1,44 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIODCODE-ZERO</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="light-mode">
+    <nav class="glass-nav">
+        <div class="logo">আপনার নাম</div>
+        <ul class="nav-links">
+            <li><a href="#articles">Articles</a></li>
+            <li><a href="#downloads">Downloads</a></li>
+            <li><a href="#forums">Forums</a></li>
+            <li><a href="#live">Live</a></li>
+            <li><a href="#newsletter">Newsletter</a></li>
+            <li><a href="#topics">Topics</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="search-btn"><i class="fas fa-search"></i></button>
+            <button id="theme-toggle"><i class="fas fa-moon"></i></button>
+            <a href="https://github.com/আপনার-ইউজারনেম" target="_blank"><i class="fab fa-github"></i></a>
+        </div>
+    </nav>
 
+    <main class="container">
+        <section id="featured" class="glass-card vertical-card">
+            <h2>Featured Content</h2>
+            <p>এখানে আপনার ফিচারড কন্টেন্ট থাকবে।</p>
+        </section>
+    </main>
+
+    <script>
+        const toggleBtn = document.getElementById('theme-toggle');
+        toggleBtn.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            document.body.classList.toggle('light-mode');
+            toggleBtn.innerHTML = document.body.classList.contains('dark-mode') ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
+        });
+    </script>
+</body>
+</html>
